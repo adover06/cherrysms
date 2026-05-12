@@ -2,7 +2,7 @@ import sys
 
 def rush(x, y):
     if x <= 0 or y <= 0:
-        print("Invalid size")
+        print("Invalid size", file=sys.stderr)
         return
 
     for i in range(y):
